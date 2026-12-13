@@ -68,7 +68,7 @@ const COLLABORATORS = [
   { name: "Technical University of Munich",      country: "Germany",               url: "https://dardem.github.io/"},
   { name: "Saarland University",                 country: "Germany",               url: "https://dardem.github.io/"},
   { name: "Leiden University",                   country: "Netherlands",           url: "https://dardem.github.io/"},
-  { name: "University of Spain",                 country: "Spain",                 url: "https://dardem.github.io/"},
+  { name: "University of Barcelona",                 country: "Spain",                 url: "https://dardem.github.io/"},
   { name: "National University of Singapore",    country: "Singapore",             url: "https://dardem.github.io/"},
   { name: "National Autonomous University of Mexico",    country: "Mexico",        url: "https://dardem.github.io/"},
   { name: "Delhi Technological University",      country: "India",        url: "https://dardem.github.io/"},
