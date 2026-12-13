@@ -50,7 +50,13 @@ const NEWS = [
 ];
 
 const COLLABORATORS = [
-  { name: "University of Chile",                       country: "Chile",         url: "https://uchile.cl" },
+  { name: "University of Chile",                 country: "Chile",                url: "https://uchile.cl" },
+  { name: "Fabrício Benevenuto",                 country: "Brazil",               url: "https://homepages.dcc.ufmg.br/~fabricio/" },
+  { name: "Jackson Trager",                      country: "United States",         url: "https://www.jacksonptrager.com/"},
+  { name: "Ameeta Agrawal",                      country: "United States",         url: "https://nlp.cs.pdx.edu/"},
+  { name: "Matteo Guida",                        country: "Australia",             url: "https://mattguida.github.io/"},
+   
+   
 ];
 
 
