@@ -1,0 +1,84 @@
+/* =========================================================================
+   NEWS & COLLABORATIONS — edit only this file.
+   - NEWS: most recent first. The homepage shows the first 6;
+     the News page (pages/press.html) shows all of them.
+   - COLLABORATORS: institutions you collaborate with in your papers.
+   The entries below are EXAMPLES built from your homepage — replace/add yours.
+   ========================================================================= */
+
+const NEWS = [
+  {"date": "Apr 6, 2026", "text": "Our paper has been accepted at ACL 2026! We introduce SMRA (Supervised Moral Rationale Attention), the first framework to supervise neural attention with moral rationales."},
+  {"date": "Mar 2, 2026", "text": "Proud to receive the PROPOR 2026 Best PhD Dissertation Award for outstanding doctoral research in Natural Language Processing for Portuguese and Galician. <a href=\"https://propor2026.ufba.br/\">Check it out!</a>"},
+  {"date": "Feb 21, 2026", "text": "Excited to be member of the Digital Trust Council Trustworthy AI Standards Researchers, chosen from over 400 applicants worldwide! I look forward to contributing to research on effective and global trustworthy AI standards. <a href=\"https://www.linkedin.com/posts/digital-trust-council_is-trustworthy-ai-all-risk-no-reward-how-activity-7433179299647713281-8cBV?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAABLyByMBicfgEGe5x_Dei2tnAjJaGiOydP0\">Check it out!</a>"},
+  {"date": "Jan 13, 2026", "text": "Honored to be one of the winners of the International Trevisan Prize for Students “AI for Good” 2025 awarded by the Computer Science Department of Bocconi University and EDGE! This prestigious award honors the legacy of Prof. Luca Trevisan by celebrating rigorous computer science in service of social inclusion and real-world impact. <a href=\"https://cs.unibocconi.eu/news/trevisan-prize-students-ai-good-winners\">Check it out!</a>"},
+  {"date": "Dec 4, 2025", "text": "Very proud to present two posters at the 2025 Synthesizer Open Showcase, hosted by the Applied Social Media Lab (ASML) at the Berkman Klein Center for Internet &amp; Society at Harvard University! <a href=\"https://www.linkedin.com/posts/bkcharvard_today-im-in-the-usa-sharing-my-latest-research-activity-7403849641949097984-3P49?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAABLyByMBicfgEGe5x_Dei2tnAjJaGiOydP0\">Check it out!</a>"},
+  {"date": "Nov 23, 2025", "text": "Very glad to be selected among the top 25% of candidates in the Brazil Conference Researchers Program 2026, promoted by MIT and Harvard, in recognition of dedication, excellence, and a strong commitment to developing innovative solutions to real-world challenges in Brazil. <a href=\"https://favargas.wordpress.com/wp-content/uploads/2026/02/brazil-conference-2026.pdf\">Check it out!</a>"},
+  {"date": "Nov 8, 2025", "text": "Our paper has been accepted at AAAI 2026! We introduce SRA-Supervised Rational Attention, an extension of my Ph.D. that proposes a self-explaining framework aligning attention mechanisms with human rationales for hate speech detection."},
+  {"date": "Sep 24, 2025", "text": "My Ph.D. thesis was nominated by Brazilian Computer Society for the Thesis and Dissertation Award (CTD) in Computational Social Science (Multimedia, Hypermedia, and the Web). <a href=\"https://sol.sbc.org.br/index.php/webmedia_estendido/article/view/38154\">Check it out!</a>"},
+  {"date": "Sep 20, 2025", "text": "Excited to serve on the evaluation committee of the HACKATHON RAIA 2025! The event will provide a unique environment for the development of cutting-edge AI solutions to tackle misinformation with recognition through awards."},
+  {"date": "Aug 20, 2025", "text": "Our paper has been accepted at EMNLP 2025! We introduce a multilingual benchmark dataset to evaluate how LLMs reason morally when handling hate speech, using multi-hop explanations."},
+  {"date": "Aug 8, 2025", "text": "My Ph.D. thesis has been recognized as the best in the field of Artificial Intelligence in Brazil, receiving the prestigious Maria Carolina Monard Award! <a href=\"doc/ResultadoPremioMariaCarolinaMonard2025.pdf\">Check it out!</a>"},
+  {"date": "Jul 1, 2025", "text": "Excited to supervise two students at the DeepXplain Summer School on Explainable and Trustworthy AI at the University of Oslo, where we are working on an extension of my PhD research: Supervised Rational Attention (SRA)."},
+  {"date": "May 7, 2025", "text": "My Ph.D. thesis was nominated by Brazilian Computer Society for the Thesis and Dissertation Award (CTD) in the broader Computer Science area. <a href=\"https://sol.sbc.org.br/index.php/ctd/article/view/36355\">Check it out!</a>"},
+  {"date": "Feb 28, 2025", "text": "Our paper \"Discourse-aware annotation guideline for low-resource languages\" has finally been published in the <b>Natural Language Processing Journal</b> (Cambridge University Press)! By explicitly modeling discourse-level phenomena, our approach not only enhances data quality but also helps to produce more interpretable machine learning models."},
+  {"date": "Jan 15, 2025", "text": "Honored to be part of the Program Committee for the \"Towards a safer web for women: first international workshop on protecting women online\" at the web conference 2025\", hosted in Sydney, Australia."},
+  {"date": "Dec 5, 2024", "text": "Our <b>IJCNN 2025 Special Session:</b> \"Explainable deep neural networks for responsible AI: post-hoc and self-explaining approaches (DeepXplain 2025)\" has been accepted! This session will bring innovative discussions on making Deep Neural Networks (DNNs) more transparent and responsible."},
+  {"date": "Nov 29, 2024", "text": "Our paper has been accepted at COLING 2025! In this paper, we introduce the \"HateBRXplain, the first benchmark dataset for explainable hate speech detection in Portuguese\"."},
+  {"date": "Nov 12, 2024", "text": "Our paper has been accepted at FEVER @ EMNLP 2024! We introduce the \"SELFAR - Sentence-Level Factual Reasoning for Explainable Fact-Checking!\""},
+  {"date": "Sep 6, 2024", "text": "Our paper, \"Context-aware and expert data resources for Brazilian Portuguese hate speech detection\" has been published online in the <b>Natural Language Processing Journal</b> by Cambridge University Press!"},
+  {"date": "Sep 5, 2024", "text": "Honored to be selected as an organizer for the Workshop on Online Abuse and Harms (WOAH @ ACL 2025) alongside Flor Miriam Plaza del Arco, Agostina Calabrese, Debora Nozza, Christine de Kock and Zeerak Talat."},
+  {"date": "Jun 16, 2024", "text": "Our paper has been accepted at WOAH @ NAACL 2024! We introduced the \"HausaHate: The first benchmark dataset for Hate Speech Detection in Hausa!\""},
+  {"date": "Apr 1, 2024", "text": "I am visiting the Computational Social Science - Morality and Language Lab at the University of Southern California (USC) in LA under the supervision of Professor Morteza Dehghani. I am excited about exchanging knowledge about disinformation, hate speech, and AI explainability, as well as discussing potential future collaborations!"},
+  {"date": "Feb 16, 2024", "text": "Honored to be a Keynote Speaker at the TechCLAVE 2024 International Conference, organized by the PG Department of Journalism and Communication at DG Vaishnav College in Chennai, India. I will be sharing insights on fine-grained factuality and media bias prediction. I'm looking forward to engaging with global experts on the role of technology in shaping journalism and digital media."},
+  {"date": "Dec 4, 2023", "text": "Honored to receive the prestigious <b>Google Latin America Research Award (LARA) PhD Fellowship!</b> This recognition highlights my contributions to the field and supports my ongoing research on responsible AI and social impact."},
+  {"date": "Nov 16, 2023", "text": "Invited to speaker at the Conference on Harmful Online Communication at GESIS – Leibniz Institute for the Social Sciences in Cologne, Germany. My talk provided insights into the rigorous computational methods and benchmark datasets we developed in Brazil to combat disinformation and hate speech on social media platforms."},
+  {"date": "Sep 8, 2023", "text": "Three of our papers have been accepted at RANLP 2023! We presented three full papers covering fact-checking, hate speech detection, media bias, and social stereotype bias mitigation."},
+  {"date": "Sep 4, 2022", "text": "Invited to be a Dataset Co-Chair for ICWSM'23, alongside Kokil Jaidka, Michael Sirivianos, and Siqi Wu!"},
+  {"date": "Jun 20, 2022", "text": "Two of our papers have been accepted at LREC 2022! We introduced the \"HateBR, the first benchmark dataset for hate speech detection in Brazilian Portuguese\" and \"A Survey on Rhetorical Structure Theory for Online Deception Detection\"."},
+  {"date": "Nov 3, 2021", "text": "Very excited to have been invited to serve as Accessibility Chair for ICWSM 2022!"},
+  {"date": "Sep 1, 2021", "text": "Our paper has been accepted at RANLP 2021! The \"Contextual-Lexicon Approach for Abusive Language Detection\" introduces a contextualized Bag-of-Words (BoW) model that leverages an interpretable input representation with feature saliency to improve both interpretability and fairness in hate speech detection."},
+  {"date": "Jun 8, 2021", "text": "Proud to have contributed to the first Diversity &amp; Inclusion (D&amp;I) initiatives for ICWSM! The report outlines concrete actions and lessons learned to help foster a more inclusive and welcoming conference. <a href=\"https://workshop-proceedings.icwsm.org/abstract.php?id=2021_00\">Check it out!</a>"},
+  {"date": "Apr 17, 2020", "text": "Participated in the \"Antisemitism on Social Media Datathon and Hackathon\", an international project led by Professors Gunther Jikeli and Damir Cavar from NLP research group at Indiana University, USA. <a href=\"https://isca.indiana.edu/news-events/archive/Antisemitism-on-Social-Media-Workshops-in-May-2020.html\">Check it out!</a>"}
+];
+
+const COLLABORATORS = [
+  { name: "University of Chile",                       country: "Chile",         url: "https://uchile.cl" },
+  { name: "University of São Paulo",                   country: "Brazil",        url: "https://www.icmc.usp.br/" },
+  { name: "São Paulo State University",                country: "Brazil",        url: "https://www.unesp.br/" },
+  { name: "University of Southern California",         country: "United States", url: "https://www.usc.edu/" },
+  { name: "University of Tübingen",                    country: "Germany",       url: "https://uni-tuebingen.de/" },
+  { name: "GESIS – Leibniz Institute for the Social Sciences", country: "Germany", url: "https://www.gesis.org/en/home" },
+  { name: "Idiap Research Institute",                  country: "Switzerland",   url: "https://www.idiap.ch/" },
+  { name: "Bocconi University",                        country: "Italy",         url: "https://www.unibocconi.eu/" },
+  { name: "Digital Trust Council",                     country: "",              url: "https://digitaltrustcouncil.com/research" }
+];
+
+/* ---------- rendering (no need to edit below) ---------- */
+
+function renderNews(targetId, limit) {
+  const el = document.getElementById(targetId);
+  if (!el) return;
+  const items = limit ? NEWS.slice(0, limit) : NEWS;
+  el.innerHTML = items.map(n =>
+    `<li><span class="fv-news-date">${n.date}</span><span class="fv-news-text">${n.text}</span></li>`
+  ).join("");
+}
+
+function renderCollaborators(targetId) {
+  const el = document.getElementById(targetId);
+  if (!el) return;
+  el.innerHTML = COLLABORATORS.map(c =>
+    `<a href="${c.url}" target="_blank" rel="noopener noreferrer"${c.country ? ` title="${c.country}"` : ""}>${c.name}</a>`
+  ).join('<span class="fv-dot">·</span>');
+
+  const note = document.getElementById(targetId + "-count");
+  if (note) {
+    const countries = new Set(COLLABORATORS.map(c => c.country).filter(Boolean)).size;
+    note.textContent = `${COLLABORATORS.length} institutions · ${countries} countries`;
+  }
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  renderNews("latest-news", 6);
+  renderCollaborators("collab-list");
+});
