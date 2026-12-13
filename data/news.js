@@ -7,14 +7,14 @@
    ========================================================================= */
 
 const NEWS = [
-  {"date": "Dec 4, 2026", "text": "We are organizing DeepXplain 2027, co-located with IJCNN 2027, taking place in Cape Town, South Africa, on June 14–18, 2027!"}
-  {"date": "Nov 23, 2026", "text": "Invited talk at Leiden University on human rationale supervision for language model interpretability and alignment. Many thanks to Dr. Akrati Saxena and the ALFa research group for the invitation!"}
-  {"date": "Nov 19, 2026", "text": "Visited the RHET AI Center at the University of Tübingen and participated in the networking workshop “Epistemic AI (In)Justices: Rethinking Science Communication and Global Research Collaboration.”"}
-  {"date": "Nov 18, 2026", "text": "Panelist at the 7th International Forum on Global South Studies, AI & Global Justice Day, at the University of Tübingen, discussing the entangled relations between Artificial Intelligence and Water in Latin America."}
-  {"date": "Oct 14, 2026","text": "Invited speaker at seminar “Advances and Challenges in the Automated Study of Violence in Digital Environments,” organized by Chile’s Electoral Service (SERVEL)."}
-  {"date": "Sep 24–25, 2026", "text": "Invited participant at the Digital Trust Council AI Trust Summit, hosted by Harvard’s Berkman Klein Center, bringing together 50 global leaders to discuss the future of Trustworthy AI."}
-  {"date": "Aug 10, 2026","text": "Awarded a $10,000 AI for Public Goods (AI4PG) 2026 Grant for our project on equity-aware explainable AI for funding allocation and addressing hate speech in Latin America, selected among 135 proposals from 38 countries."}
-  {"date": "Jun 20, 2026", "text": "Invited keynote speaker at RAIA Conference 2026 in University of São Paulo, on Interpretable Alignment of Attention Mechanisms with Moral Rationales for Hate Speech Detection."}
+  {"date": "Dec 4, 2026", "text": "We are organizing DeepXplain 2027, co-located with IJCNN 2027, taking place in Cape Town, South Africa, on June 14–18, 2027!"},
+  {"date": "Nov 23, 2026", "text": "Invited talk at Leiden University on human rationale supervision for language model interpretability and alignment. Many thanks to Dr. Akrati Saxena and the ALFa research group for the invitation!"},
+  {"date": "Nov 19, 2026", "text": "Visited the RHET AI Center at the University of Tübingen and participated in the networking workshop “Epistemic AI (In)Justices: Rethinking Science Communication and Global Research Collaboration.”"},
+  {"date": "Nov 18, 2026", "text": "Panelist at the 7th International Forum on Global South Studies, AI & Global Justice Day, at the University of Tübingen, discussing the entangled relations between Artificial Intelligence and Water in Latin America."},
+  {"date": "Oct 14, 2026","text": "Invited speaker at seminar “Advances and Challenges in the Automated Study of Violence in Digital Environments,” organized by Chile’s Electoral Service (SERVEL)."},
+  {"date": "Sep 24–25, 2026", "text": "Invited participant at the Digital Trust Council AI Trust Summit, hosted by Harvard’s Berkman Klein Center, bringing together 50 global leaders to discuss the future of Trustworthy AI."},
+  {"date": "Aug 10, 2026","text": "Awarded a $10,000 AI for Public Goods (AI4PG) 2026 Grant for our project on equity-aware explainable AI for funding allocation and addressing hate speech in Latin America, selected among 135 proposals from 38 countries."},
+  {"date": "Jun 20, 2026", "text": "Invited keynote speaker at RAIA Conference 2026 in University of São Paulo, on Interpretable Alignment of Attention Mechanisms with Moral Rationales for Hate Speech Detection."},
   {"date": "Apr 6, 2026", "text": "Our paper has been accepted at ACL 2026! We introduce SMRA (Supervised Moral Rationale Attention), the first framework to supervise neural attention with moral rationales."},
   {"date": "Mar 2, 2026", "text": "Proud to receive the PROPOR 2026 Best PhD Dissertation Award for outstanding doctoral research in Natural Language Processing for Portuguese and Galician. <a href=\"https://propor2026.ufba.br/\">Check it out!</a>"},
   {"date": "Feb 21, 2026", "text": "Excited to be member of the Digital Trust Council Trustworthy AI Standards Researchers, chosen from over 400 applicants worldwide! I look forward to contributing to research on effective and global trustworthy AI standards. <a href=\"https://www.linkedin.com/posts/digital-trust-council_is-trustworthy-ai-all-risk-no-reward-how-activity-7433179299647713281-8cBV?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAABLyByMBicfgEGe5x_Dei2tnAjJaGiOydP0\">Check it out!</a>"},
@@ -109,13 +109,40 @@ function renderMap(targetId) {
   const dots = collabCountries().filter(k => COUNTRY_COORDS[k]).map(k => {
     const [lat, lon] = COUNTRY_COORDS[k];
     const x = lon + 180, y = 83 - lat;
-    const label = inst[k] ? `${k} — ${inst[k].join(", ")}` : k;
-    return `<g class="fv-pin"><title>${label}</title>
+    return `<g class="fv-pin" data-country="${k}" data-x="${x}" data-y="${y}" tabindex="0">
+      <circle class="fv-hit" cx="${x}" cy="${y}" r="2.6"/>
       <circle class="fv-pulse" cx="${x}" cy="${y}" r="1.7"/>
       <circle class="fv-core" cx="${x}" cy="${y}" r="1.7"/></g>`;
   }).join("");
   el.innerHTML = `<svg viewBox="0 0 360 140" role="img" aria-label="Map of collaborating countries">
-    <image href="img/world-dots.svg" x="0" y="0" width="360" height="140"/>${dots}</svg>`;
+    <image href="img/world-dots.svg" x="0" y="0" width="360" height="140"/>${dots}</svg>
+    <div class="fv-tip" role="tooltip"></div>`;
+
+  const tip = el.querySelector(".fv-tip");
+  let pinned = null;
+  const show = g => {
+    const k = g.dataset.country, x = +g.dataset.x, y = +g.dataset.y;
+    const list = inst[k] ? inst[k].map(n => `<div>${n}</div>`).join("") : "";
+    tip.innerHTML = `<span class="fv-tip-country">${k}</span>${list}`;
+    tip.style.left = (x / 360 * 100) + "%";
+    tip.style.top  = (y / 140 * 100) + "%";
+    tip.classList.toggle("fv-left",  x > 300);
+    tip.classList.toggle("fv-right", x < 60);
+    tip.classList.toggle("fv-below", y < 30);
+    tip.classList.add("show");
+    el.querySelectorAll(".fv-pin.active").forEach(p => p.classList.remove("active"));
+    g.classList.add("active");
+  };
+  const hide = () => { tip.classList.remove("show"); el.querySelectorAll(".fv-pin.active").forEach(p => p.classList.remove("active")); };
+
+  el.querySelectorAll(".fv-pin").forEach(g => {
+    g.addEventListener("mouseenter", () => show(g));
+    g.addEventListener("mouseleave", () => { if (pinned !== g) { pinned ? show(pinned) : hide(); } });
+    g.addEventListener("focus", () => show(g));
+    g.addEventListener("blur", () => { if (!pinned) hide(); });
+    g.addEventListener("click", e => { e.stopPropagation(); if (pinned === g) { pinned = null; hide(); } else { pinned = g; show(g); } });
+  });
+  document.addEventListener("click", () => { pinned = null; hide(); });
 }
 
 function renderNews(targetId, limit) {
@@ -140,6 +167,33 @@ function renderCollaborators(targetId) {
     note.textContent = `${COLLABORATORS.length} institutions · ${countries} countries`;
   }
 }
+
+/* Styles for the map tooltip (injected here so index.html needs no change) */
+(function () {
+  const css = `
+  .fv-collab-map { position: relative; }
+  .fv-hit { fill: transparent; }
+  .fv-pin { cursor: pointer; outline: none; }
+  .fv-pin.active .fv-core { fill: #0056b3; }
+  .fv-tip { position: absolute; z-index: 5; pointer-events: none;
+    transform: translate(-50%, calc(-100% - 12px));
+    background: #fff; border: 1px solid #e6e6e6; border-radius: 6px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    padding: 8px 12px; font-size: 0.74rem; line-height: 1.5; color: #444;
+    text-align: left; white-space: nowrap;
+    opacity: 0; transition: opacity .15s ease; }
+  .fv-tip.show { opacity: 1; }
+  .fv-tip.fv-left  { transform: translate(calc(-100% + 16px), calc(-100% - 12px)); }
+  .fv-tip.fv-right { transform: translate(-16px, calc(-100% - 12px)); }
+  .fv-tip.fv-below { margin-top: 0; transform: translate(-50%, 12px); }
+  .fv-tip.fv-below.fv-left  { transform: translate(calc(-100% + 16px), 12px); }
+  .fv-tip.fv-below.fv-right { transform: translate(-16px, 12px); }
+  .fv-tip-country { display: block; font-size: 0.64rem; letter-spacing: .14em; text-transform: uppercase; color: #9a9a9a; font-weight: 600; }
+  .fv-tip-country:only-child { font-size: 0.74rem; letter-spacing: .06em; color: #444; }
+  ul.fv-news li { grid-template-columns: 110px 1fr; }
+  @media (max-width: 600px) { ul.fv-news li { grid-template-columns: 1fr; } }`;
+  const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+})();
 
 document.addEventListener("DOMContentLoaded", () => {
   renderNews("latest-news", 6);
