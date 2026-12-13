@@ -51,19 +51,25 @@ const NEWS = [
 
 const COLLABORATORS = [
   { name: "University of Chile",                 country: "Chile",                url: "https://uchile.cl" },
-  { name: "Fabrício Benevenuto",                 country: "Brazil",               url: "https://homepages.dcc.ufmg.br/~fabricio/" },
-  { name: "Jackson Trager",                      country: "United States",         url: "https://www.jacksonptrager.com/"},
-  { name: "Ameeta Agrawal",                      country: "United States",         url: "https://nlp.cs.pdx.edu/"},
-  { name: "Matteo Guida",                        country: "Australia",             url: "https://mattguida.github.io/"},
-  { name: "Shamsuddeen Hassan Muhammad",         country: "United Kingdom",        url: "https://shmuhammadd.github.io/"},
+  { name: "Federal University of Minas Gerais",  country: "Brazil",               url: "https://homepages.dcc.ufmg.br/~fabricio/" },
+  { name: "University of São Paulo",             country: "Brazil",               url: "https://homepages.dcc.ufmg.br/~fabricio/" },
+  { name: "Fluminense Federal University",       country: "Brazil",               url: "https://homepages.dcc.ufmg.br/~fabricio/" },
+  { name: "University of Southern California",   country: "United States",         url: "https://www.jacksonptrager.com/"},
+  { name: "Google Research",                     country: "United States",         url: "https://www.jacksonptrager.com/"},
+  { name: "University of Oslo",                  country: "Norway",                url: "https://nlp.cs.pdx.edu/"},
+  { name: "Portland State University",           country: "United States",         url: "https://nlp.cs.pdx.edu/"},
+  { name: "Virginia Tech",                       country: "United States",         url: "https://nlp.cs.pdx.edu/"},
+  { name: "University of Melbourne",             country: "Australia",             url: "https://mattguida.github.io/"},
+  { name: "Imperial College London",             country: "United Kingdom",        url: "https://shmuhammadd.github.io/"},
   { name: "Shamsuddeen Hassan Muhammad",         country: "Nigeria",               url: "https://shmuhammadd.github.io/"},
   { name: "Idris Abdulmumin",                    country: "South Africa",          url: "https://abumafrim.com/"},
   { name: "Daryna Dementieva",                   country: "Germany",               url: "https://dardem.github.io/"},
-  
+  { name: "Saarland University",                 country: "Germany",               url: "https://dardem.github.io/"},
+  { name: "Leiden University",                   country: "Netherlands",           url: "https://dardem.github.io/"},
+  { name: "University of Spain",                 country: "Spain",                 url: "https://dardem.github.io/"},
+  { name: "National University of Singapore",    country: "Singapore",             url: "https://dardem.github.io/"},
+  { name: "National Autonomous University of Mexico",    country: "Mexico",             url: "https://dardem.github.io/"},
 
-  
-   
-   
 ];
 
 
