@@ -164,7 +164,8 @@ Francielle Vargas
   </div>
 </header>
 
-
+<script src="data/news.js"></script>
+   
 <!-- JavaScript -->
 <script>
 function loadPage(page) {
@@ -175,6 +176,7 @@ function loadPage(page) {
         <button onclick="goHome()" style="margin-bottom: 10px;">⬅ Back</button>
         ${data}
       `;
+      if (document.getElementById('all-news')) renderNews('all-news');
       window.scrollTo(0, 0); // Scroll to the top
     })
     .catch(error => console.error('Error loading the page:', error));
@@ -505,16 +507,61 @@ function goHome() {
               <a href="https://aclanthology.org/2022.lrec-1.777/">[LREC 2022]</a> 
             </div>
         </li>
-  
-           
         </div>
       </li>
-  
     </ul>
   </div>
 </div>
 
+<!-- ===================== LATEST NEWS + COLLABORATIONS ===================== -->
+<style>
+  .fv-section { width: 100%; max-width: 1200px; margin: 30px auto 0 auto; padding: 0 20px; box-sizing: border-box; }
+  .fv-card { background: #fff; padding: 24px; border-radius: 8px; box-shadow: 0 6px 8px rgba(0,0,0,0.1); font-size: 0.86rem; }
+  .fv-card-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 14px; }
+  .fv-card-head h6 { margin: 0; }
+  .fv-more { font-size: 0.8rem; color: #007BFF !important; cursor: pointer; white-space: nowrap; }
+  .fv-more:hover { text-decoration: underline; }
 
+  ul.fv-news { list-style: none; margin: 0; padding: 0; }
+  ul.fv-news li {
+    display: grid; grid-template-columns: 80px 1fr; gap: 14px;
+    font-size: 0.86rem; line-height: 1.5; margin: 0;
+    padding: 8px 0; border-bottom: 1px solid #f0f0f0;
+  }
+  ul.fv-news li:last-child { border-bottom: 0; }
+  ul.fv-news a { color: #007BFF; text-decoration: none; }
+  ul.fv-news a:hover { text-decoration: underline; }
+  .fv-news-date { color: #888; font-variant-numeric: tabular-nums; }
+
+  .fv-collab { text-align: center; margin: 40px auto 10px auto; }
+  .fv-collab-title { font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: #999; margin-bottom: 12px; }
+  .fv-collab-list { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 4px; font-size: 0.82rem; line-height: 1.6; }
+  .fv-collab-list a { color: #666; text-decoration: none; transition: color .2s; }
+  .fv-collab-list a:hover { color: #222; text-decoration: none; }
+  .fv-dot { color: #ccc; margin: 0 6px; }
+  .fv-collab-count { font-size: 0.7rem; color: #aaa; margin-top: 10px; }
+
+  @media (max-width: 600px) {
+    ul.fv-news li { grid-template-columns: 1fr; gap: 2px; }
+  }
+</style>
+
+<div class="fv-section">
+  <div class="fv-card">
+    <div class="fv-card-head">
+      <h6>Latest News</h6>
+      <a class="fv-more" onclick="loadPage('pages/press.html')">All news →</a>
+    </div>
+    <ul class="fv-news" id="latest-news"></ul>
+  </div>
+
+  <div class="fv-collab">
+    <div class="fv-collab-title">Collaborating Institutions</div>
+    <div class="fv-collab-list" id="collab-list"></div>
+    <div class="fv-collab-count" id="collab-list-count"></div>
+  </div>
+</div>
+<!-- =================== END LATEST NEWS + COLLABORATIONS =================== -->
 
 <hr style="border: 0; border-top: 2px solid #ccc; margin-top: 20px;">
   <article>
