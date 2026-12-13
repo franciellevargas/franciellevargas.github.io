@@ -53,7 +53,62 @@ const COLLABORATORS = [
   { name: "Digital Trust Council",                     country: "",              url: "https://digitaltrustcouncil.com/research" }
 ];
 
-/* ---------- rendering (no need to edit below) ---------- */
+
+/* ===== MAP =====
+   MAP_COUNTRIES: every country with a dot on the map.
+   (Countries of the institutions in COLLABORATORS are added automatically.)
+   To add a country: put its name in MAP_COUNTRIES and its position in COUNTRY_COORDS. */
+const MAP_COUNTRIES = [
+  "Brazil", "United States", "Chile", "United Kingdom", "Norway", "Japan",
+  "Germany", "Australia", "Mexico", "Netherlands", "Spain", "South Africa",
+  "Burkina Faso", "Nigeria", "Singapore", "Turkey", "Switzerland", "Bulgaria"
+];
+
+/* Position of each country's dot: [latitude, longitude] */
+const COUNTRY_COORDS = {
+  "Brazil":         [-23.5,  -46.6],
+  "United States":  [ 34.0, -118.2],
+  "Chile":          [-33.4,  -70.7],
+  "Mexico":         [ 19.4,  -99.1],
+  "United Kingdom": [ 52.5,   -1.5],
+  "Norway":         [ 60.5,    9.0],
+  "Netherlands":    [ 52.4,    4.9],
+  "Germany":        [ 51.0,   10.5],
+  "Switzerland":    [ 46.8,    8.0],
+  "Italy":          [ 42.5,   12.5],
+  "Spain":          [ 40.4,   -3.7],
+  "Bulgaria":       [ 42.7,   25.0],
+  "Turkey":         [ 39.5,   32.0],
+  "Burkina Faso":   [ 12.4,   -1.5],
+  "Nigeria":        [  9.1,    7.5],
+  "South Africa":   [-26.2,   28.0],
+  "Singapore":      [  1.35, 103.8],
+  "Japan":          [ 35.7,  139.7],
+  "Australia":      [-33.9,  151.2]
+};
+
+function collabCountries() {
+  const set = new Set(MAP_COUNTRIES);
+  COLLABORATORS.forEach(c => { if (c.country) set.add(c.country); });
+  return [...set];
+}
+
+function renderMap(targetId) {
+  const el = document.getElementById(targetId);
+  if (!el) return;
+  const inst = {};
+  COLLABORATORS.forEach(c => { if (c.country) (inst[c.country] = inst[c.country] || []).push(c.name); });
+  const dots = collabCountries().filter(k => COUNTRY_COORDS[k]).map(k => {
+    const [lat, lon] = COUNTRY_COORDS[k];
+    const x = lon + 180, y = 83 - lat;
+    const label = inst[k] ? `${k} — ${inst[k].join(", ")}` : k;
+    return `<g class="fv-pin"><title>${label}</title>
+      <circle class="fv-pulse" cx="${x}" cy="${y}" r="1.7"/>
+      <circle class="fv-core" cx="${x}" cy="${y}" r="1.7"/></g>`;
+  }).join("");
+  el.innerHTML = `<svg viewBox="0 0 360 140" role="img" aria-label="Map of collaborating countries">
+    <image href="img/world-dots.svg" x="0" y="0" width="360" height="140"/>${dots}</svg>`;
+}
 
 function renderNews(targetId, limit) {
   const el = document.getElementById(targetId);
@@ -73,7 +128,7 @@ function renderCollaborators(targetId) {
 
   const note = document.getElementById(targetId + "-count");
   if (note) {
-    const countries = new Set(COLLABORATORS.map(c => c.country).filter(Boolean)).size;
+    const countries = collabCountries().length;
     note.textContent = `${COLLABORATORS.length} institutions · ${countries} countries`;
   }
 }
@@ -81,4 +136,5 @@ function renderCollaborators(targetId) {
 document.addEventListener("DOMContentLoaded", () => {
   renderNews("latest-news", 6);
   renderCollaborators("collab-list");
+  renderMap("collab-map");
 });
