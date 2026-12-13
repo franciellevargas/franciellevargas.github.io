@@ -55,6 +55,13 @@ const COLLABORATORS = [
   { name: "Jackson Trager",                      country: "United States",         url: "https://www.jacksonptrager.com/"},
   { name: "Ameeta Agrawal",                      country: "United States",         url: "https://nlp.cs.pdx.edu/"},
   { name: "Matteo Guida",                        country: "Australia",             url: "https://mattguida.github.io/"},
+  { name: "Shamsuddeen Hassan Muhammad",         country: "United Kingdom",        url: "https://shmuhammadd.github.io/"},
+  { name: "Shamsuddeen Hassan Muhammad",         country: "Nigeria",               url: "https://shmuhammadd.github.io/"},
+  { name: "Idris Abdulmumin",                    country: "South Africa",          url: "https://abumafrim.com/"},
+  { name: "Daryna Dementieva",                   country: "Germany",               url: "https://dardem.github.io/"},
+  
+
+  
    
    
 ];
