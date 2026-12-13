@@ -103,7 +103,6 @@ const COUNTRY_COORDS = {
   "Spain":          [ 40.4,   -3.7],
   "Bulgaria":       [ 42.7,   25.0],
   "Turkey":         [ 39.5,   32.0],
-  "Burkina Faso":   [ 12.4,   -1.5],
   "Nigeria":        [  9.1,    7.5],
   "South Africa":   [-26.2,   28.0],
   "Singapore":      [  1.35, 103.8],
