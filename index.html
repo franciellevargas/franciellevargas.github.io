@@ -540,6 +540,14 @@ function goHome() {
   .fv-dot { color: #ccc; margin: 0 6px; }
   .fv-collab-count { font-size: 0.7rem; color: #aaa; margin-top: 10px; }
 
+  .fv-collab-map { max-width: 720px; margin: 18px auto 0 auto; }
+  .fv-collab-map svg { width: 100%; height: auto; display: block; }
+  .fv-core { fill: #007BFF; stroke: #fff; stroke-width: 0.6; }
+  .fv-pulse { fill: #007BFF; opacity: 0.25; transform-box: fill-box; transform-origin: center; animation: fv-pulse 2.8s ease-out infinite; }
+  .fv-pin:hover .fv-core { fill: #0056b3; }
+  @keyframes fv-pulse { 0% { transform: scale(1); opacity: .35; } 100% { transform: scale(3.2); opacity: 0; } }
+   @media (prefers-reduced-motion: reduce) { .fv-pulse { animation: none; } }
+  
   @media (max-width: 600px) {
     ul.fv-news li { grid-template-columns: 1fr; gap: 2px; }
   }
@@ -558,6 +566,7 @@ function goHome() {
     <div class="fv-collab-title">Collaborating Institutions</div>
     <div class="fv-collab-list" id="collab-list"></div>
     <div class="fv-collab-count" id="collab-list-count"></div>
+    <div class="fv-collab-map" id="collab-map"></div>
   </div>
 </div>
 <!-- =================== END LATEST NEWS + COLLABORATIONS =================== -->
