@@ -51,14 +51,6 @@ const NEWS = [
 
 const COLLABORATORS = [
   { name: "University of Chile",                       country: "Chile",         url: "https://uchile.cl" },
-  { name: "University of São Paulo",                   country: "Brazil",        url: "https://www.icmc.usp.br/" },
-  { name: "São Paulo State University",                country: "Brazil",        url: "https://www.unesp.br/" },
-  { name: "University of Southern California",         country: "United States", url: "https://www.usc.edu/" },
-  { name: "University of Tübingen",                    country: "Germany",       url: "https://uni-tuebingen.de/" },
-  { name: "GESIS – Leibniz Institute for the Social Sciences", country: "Germany", url: "https://www.gesis.org/en/home" },
-  { name: "Idiap Research Institute",                  country: "Switzerland",   url: "https://www.idiap.ch/" },
-  { name: "Bocconi University",                        country: "Italy",         url: "https://www.unibocconi.eu/" },
-  { name: "Digital Trust Council",                     country: "",              url: "https://digitaltrustcouncil.com/research" }
 ];
 
 
