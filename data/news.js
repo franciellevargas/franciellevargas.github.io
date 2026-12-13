@@ -7,7 +7,7 @@
    ========================================================================= */
 
 const NEWS = [
-  {"date": "Dec 4, 2026", "text": "We are organizing DeepXplain 2027, co-located with IJCNN 2027, which will take place in Cape Town, South Africa, on June 14–18, 2027. <a href=\"https://deepxplain.github.io\">Check it out!</a>"}
+  {"date": "Dec 4, 2026", "text": "We are organizing DeepXplain 2027, co-located with IJCNN 2027, which will take place in Cape Town, South Africa, on June 14–18, 2027. <a href=\"https://deepxplain.github.io\">Check it out!</a>"},
   {"date": "Nov 23, 2026", "text": "Invited talk at Leiden University on human rationale supervision for language model interpretability and alignment. Many thanks to Dr. Akrati Saxena and the ALFa research group for the invitation!"},
   {"date": "Nov 19, 2026", "text": "Visited the RHET AI Center at the University of Tübingen and participated in the networking workshop “Epistemic AI (In)Justices: Rethinking Science Communication and Global Research Collaboration.”"},
   {"date": "Nov 18, 2026", "text": "Panelist at the 7th International Forum on Global South Studies, AI & Global Justice Day, at the University of Tübingen, discussing the entangled relations between Artificial Intelligence and Water in Latin America."},
