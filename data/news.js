@@ -61,16 +61,20 @@ const COLLABORATORS = [
   { name: "Portland State University",           country: "United States",         url: "https://nlp.cs.pdx.edu/"},
   { name: "Virginia Tech",                       country: "United States",         url: "https://nlp.cs.pdx.edu/"},
   { name: "University of Melbourne",             country: "Australia",             url: "https://mattguida.github.io/"},
+  { name: "Macquarie University",                 country: "Australia",             url: "https://mattguida.github.io/"},
   { name: "Imperial College London",             country: "United Kingdom",        url: "https://shmuhammadd.github.io/"},
-  { name: "Shamsuddeen Hassan Muhammad",         country: "Nigeria",               url: "https://shmuhammadd.github.io/"},
-  { name: "Idris Abdulmumin",                    country: "South Africa",          url: "https://abumafrim.com/"},
-  { name: "Daryna Dementieva",                   country: "Germany",               url: "https://dardem.github.io/"},
+  { name: "Bayero University",                   country: "Nigeria",               url: "https://shmuhammadd.github.io/"},
+  { name: "University of Pretoria",              country: "South Africa",          url: "https://abumafrim.com/"},
+  { name: "Technical University of Munich",      country: "Germany",               url: "https://dardem.github.io/"},
   { name: "Saarland University",                 country: "Germany",               url: "https://dardem.github.io/"},
   { name: "Leiden University",                   country: "Netherlands",           url: "https://dardem.github.io/"},
   { name: "University of Spain",                 country: "Spain",                 url: "https://dardem.github.io/"},
   { name: "National University of Singapore",    country: "Singapore",             url: "https://dardem.github.io/"},
-  { name: "National Autonomous University of Mexico",    country: "Mexico",             url: "https://dardem.github.io/"},
-
+  { name: "National Autonomous University of Mexico",    country: "Mexico",        url: "https://dardem.github.io/"},
+  { name: "Delhi Technological University",      country: "India",        url: "https://dardem.github.io/"},
+  { name: "Koc University",                     country: "Turkey",        url: "https://dardem.github.io/"},
+  { name: "Institute of Information and Communication Technologies",      country: "Bulgaria",        url: "https://dardem.github.io/"},
+  { name: "University of Saint Thomas Aquinas",  country: "Bulgaria",        url: "https://dardem.github.io/"},
 ];
 
 
@@ -104,7 +108,8 @@ const COUNTRY_COORDS = {
   "South Africa":   [-26.2,   28.0],
   "Singapore":      [  1.35, 103.8],
   "Japan":          [ 35.7,  139.7],
-  "Australia":      [-33.9,  151.2]
+  "Australia":      [-33.9,  151.2],
+  "India":          [ 28.6,   77.2]
 };
 
 function collabCountries() {
