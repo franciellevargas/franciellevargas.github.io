@@ -7,6 +7,14 @@
    ========================================================================= */
 
 const NEWS = [
+  {"date": "Dec 4, 2026", "text": "We are organizing DeepXplain 2027, co-located with IJCNN 2027, taking place in Cape Town, South Africa, on June 14–18, 2027!"}
+  {"date": "Nov 23, 2026", "text": "Invited talk at Leiden University on human rationale supervision for language model interpretability and alignment. Many thanks to Dr. Akrati Saxena and the ALFa research group for the invitation!"}
+  {"date": "Nov 19, 2026", "text": "Visited the RHET AI Center at the University of Tübingen and participated in the networking workshop “Epistemic AI (In)Justices: Rethinking Science Communication and Global Research Collaboration.”"}
+  {"date": "Nov 18, 2026", "text": "Panelist at the 7th International Forum on Global South Studies, AI & Global Justice Day, at the University of Tübingen, discussing the entangled relations between Artificial Intelligence and Water in Latin America."}
+  {"date": "Oct 14, 2026","text": "Invited speaker at seminar “Advances and Challenges in the Automated Study of Violence in Digital Environments,” organized by Chile’s Electoral Service (SERVEL)."}
+  {"date": "Sep 24–25, 2026", "text": "Invited participant at the Digital Trust Council AI Trust Summit, hosted by Harvard’s Berkman Klein Center, bringing together 50 global leaders to discuss the future of Trustworthy AI."}
+  {"date": "Aug 10, 2026","text": "Awarded a $10,000 AI for Public Goods (AI4PG) 2026 Grant for our project on equity-aware explainable AI for funding allocation and addressing hate speech in Latin America, selected among 135 proposals from 38 countries."}
+  {"date": "Jun 20, 2026", "text": "Invited keynote speaker at RAIA Conference 2026 in University of São Paulo, on Interpretable Alignment of Attention Mechanisms with Moral Rationales for Hate Speech Detection."}
   {"date": "Apr 6, 2026", "text": "Our paper has been accepted at ACL 2026! We introduce SMRA (Supervised Moral Rationale Attention), the first framework to supervise neural attention with moral rationales."},
   {"date": "Mar 2, 2026", "text": "Proud to receive the PROPOR 2026 Best PhD Dissertation Award for outstanding doctoral research in Natural Language Processing for Portuguese and Galician. <a href=\"https://propor2026.ufba.br/\">Check it out!</a>"},
   {"date": "Feb 21, 2026", "text": "Excited to be member of the Digital Trust Council Trustworthy AI Standards Researchers, chosen from over 400 applicants worldwide! I look forward to contributing to research on effective and global trustworthy AI standards. <a href=\"https://www.linkedin.com/posts/digital-trust-council_is-trustworthy-ai-all-risk-no-reward-how-activity-7433179299647713281-8cBV?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAABLyByMBicfgEGe5x_Dei2tnAjJaGiOydP0\">Check it out!</a>"},
