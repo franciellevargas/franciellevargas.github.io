@@ -73,8 +73,6 @@ const COLLABORATORS = [
   { name: "National Autonomous University of Mexico",    country: "Mexico",        url: ""},
   { name: "Delhi Technological University",      country: "India",        url: ""},
   { name: "Koc University",                     country: "Turkey",        url: ""},
-  { name: "Institute of Information and Communication Technologies",      country: "Bulgaria",        url: ""},
-  { name: "University of Saint Thomas Aquinas",  country: "Bulgaria",        url: ""},
 ];
 
 
@@ -101,7 +99,6 @@ const COUNTRY_COORDS = {
   "Switzerland":    [ 46.8,    8.0],
   "Italy":          [ 42.5,   12.5],
   "Spain":          [ 40.4,   -3.7],
-  "Bulgaria":       [ 42.7,   25.0],
   "Turkey":         [ 39.5,   32.0],
   "Nigeria":        [  9.1,    7.5],
   "South Africa":   [-26.2,   28.0],
