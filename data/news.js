@@ -96,7 +96,6 @@ const COUNTRY_COORDS = {
   "Norway":         [ 60.5,    9.0],
   "Netherlands":    [ 52.4,    4.9],
   "Germany":        [ 51.0,   10.5],
-  "Switzerland":    [ 46.8,    8.0],
   "Italy":          [ 42.5,   12.5],
   "Spain":          [ 40.4,   -3.7],
   "Turkey":         [ 39.5,   32.0],
