@@ -51,8 +51,8 @@ const NEWS = [
 ];
 
 const COLLABORATORS = [
-  { name: "University of Chile",                 country: "Chile",                url: "" },
   { name: "Google Research",                     country: "United States",         url: ""},
+  { name: "University of Chile",                 country: "Chile",                url: "" },
   { name: "University of São Paulo",             country: "Brazil",               url: "" },
   { name: "Federal University of Minas Gerais",  country: "Brazil",               url: "" },
   { name: "Fluminense Federal University",       country: "Brazil",               url: "" },
