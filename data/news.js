@@ -1,3 +1,6 @@
+
+News collaborations
+ · JS
 /* =========================================================================
    NEWS & COLLABORATIONS — edit only this file.
    - NEWS: most recent first. The homepage shows the first 6;
@@ -5,7 +8,7 @@
    - COLLABORATORS: institutions you collaborate with in your papers.
    The entries below are EXAMPLES built from your homepage — replace/add yours.
    ========================================================================= */
-
+ 
 const NEWS = [
   {"date": "Dec 4, 2026", "text": "We are organizing DeepXplain 2027, co-located with IJCNN 2027, which will take place in Cape Town, South Africa, on June 14–18, 2027. <a href=\"https://deepxplain.github.io\">Check it out!</a>"},
   {"date": "Nov 23, 2026", "text": "Invited talk at Leiden University on human rationale supervision for language model interpretability and alignment. Many thanks to Dr. Akrati Saxena and the ALFa research group for the invitation!"},
@@ -49,7 +52,7 @@ const NEWS = [
   {"date": "Jun 8, 2021", "text": "Proud to have contributed to the first Diversity &amp; Inclusion (D&amp;I) initiatives for ICWSM! The report outlines concrete actions and lessons learned to help foster a more inclusive and welcoming conference. <a href=\"https://workshop-proceedings.icwsm.org/abstract.php?id=2021_00\">Check it out!</a>"},
   {"date": "Apr 17, 2020", "text": "Participated in the \"Antisemitism on Social Media Datathon and Hackathon\", an international project led by Professors Gunther Jikeli and Damir Cavar from NLP research group at Indiana University, USA. <a href=\"https://isca.indiana.edu/news-events/archive/Antisemitism-on-Social-Media-Workshops-in-May-2020.html\">Check it out!</a>"}
 ];
-
+ 
 const COLLABORATORS = [
   { name: "Google Research",                     country: "United States",         url: ""},
   { name: "University of Chile",                 country: "Chile",                url: "" },
@@ -75,20 +78,16 @@ const COLLABORATORS = [
   { name: "National University of Singapore",    country: "Singapore",             url: ""},
   { name: "National Autonomous University of Mexico",    country: "Mexico",        url: ""},
   { name: "Delhi Technological University",      country: "India",        url: ""},
-  { name: "Koc University",                     country: "Turkey",        url: ""},
+  { name: "Koç University",                     country: "Turkey",        url: ""},
 ];
-
-
+ 
+ 
 /* ===== MAP =====
-   MAP_COUNTRIES: every country with a dot on the map.
-   (Countries of the institutions in COLLABORATORS are added automatically.)
-   To add a country: put its name in MAP_COUNTRIES and its position in COUNTRY_COORDS. */
-const MAP_COUNTRIES = [
-  "Brazil", "United States", "Chile", "United Kingdom", "Norway", "Japan",
-  "Germany", "Australia", "Mexico", "Netherlands", "Spain", "South Africa",
-  "Burkina Faso", "Nigeria", "Singapore", "Turkey", "Switzerland", "Bulgaria"
-];
-
+   Countries of the institutions in COLLABORATORS are added automatically.
+   MAP_COUNTRIES: only EXTRA countries, with no institution listed in COLLABORATORS.
+   Every country also needs its position in COUNTRY_COORDS to get a dot. */
+const MAP_COUNTRIES = ["Japan"];
+ 
 /* Position of each country's dot: [latitude, longitude] */
 const COUNTRY_COORDS = {
   "Brazil":         [-23.5,  -46.6],
@@ -109,13 +108,13 @@ const COUNTRY_COORDS = {
   "Australia":      [-33.9,  151.2],
   "India":          [ 28.6,   77.2]
 };
-
+ 
 function collabCountries() {
   const set = new Set(MAP_COUNTRIES);
   COLLABORATORS.forEach(c => { if (c.country) set.add(c.country); });
   return [...set];
 }
-
+ 
 function renderMap(targetId) {
   const el = document.getElementById(targetId);
   if (!el) return;
@@ -132,7 +131,7 @@ function renderMap(targetId) {
   el.innerHTML = `<svg viewBox="0 0 360 140" role="img" aria-label="Map of collaborating countries">
     <image href="img/world-dots.svg" x="0" y="0" width="360" height="140"/>${dots}</svg>
     <div class="fv-tip" role="tooltip"></div>`;
-
+ 
   const tip = el.querySelector(".fv-tip");
   let pinned = null;
   const show = g => {
@@ -149,7 +148,7 @@ function renderMap(targetId) {
     g.classList.add("active");
   };
   const hide = () => { tip.classList.remove("show"); el.querySelectorAll(".fv-pin.active").forEach(p => p.classList.remove("active")); };
-
+ 
   el.querySelectorAll(".fv-pin").forEach(g => {
     g.addEventListener("mouseenter", () => show(g));
     g.addEventListener("mouseleave", () => { if (pinned !== g) { pinned ? show(pinned) : hide(); } });
@@ -159,7 +158,7 @@ function renderMap(targetId) {
   });
   document.addEventListener("click", () => { pinned = null; hide(); });
 }
-
+ 
 function renderNews(targetId, limit) {
   const el = document.getElementById(targetId);
   if (!el) return;
@@ -168,21 +167,18 @@ function renderNews(targetId, limit) {
     `<li><span class="fv-news-date">${n.date}</span><span class="fv-news-text">${n.text}</span></li>`
   ).join("");
 }
-
+ 
+/* Shows only the count. Institution names appear in the map tooltips. */
 function renderCollaborators(targetId) {
   const el = document.getElementById(targetId);
-  if (!el) return;
-  el.innerHTML = COLLABORATORS.map(c =>
-    `<a href="${c.url}" target="_blank" rel="noopener noreferrer"${c.country ? ` title="${c.country}"` : ""}>${c.name}</a>`
-  ).join('<span class="fv-dot">·</span>');
-
+  if (el) el.style.display = "none";
+ 
   const note = document.getElementById(targetId + "-count");
   if (note) {
-    const countries = collabCountries().length;
-    note.textContent = `${COLLABORATORS.length} institutions · ${countries} countries`;
+    note.textContent = `${COLLABORATORS.length} institutions · ${collabCountries().length} countries`;
   }
 }
-
+ 
 /* Styles for the map tooltip (injected here so index.html needs no change) */
 (function () {
   const css = `
@@ -209,9 +205,10 @@ function renderCollaborators(targetId) {
   @media (max-width: 600px) { ul.fv-news li { grid-template-columns: 1fr; } }`;
   const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 })();
-
+ 
 document.addEventListener("DOMContentLoaded", () => {
   renderNews("latest-news", 6);
   renderCollaborators("collab-list");
   renderMap("collab-map");
 });
+ 
