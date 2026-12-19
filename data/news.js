@@ -178,7 +178,7 @@ function renderCollaborators(targetId) {
 
   const note = document.getElementById(targetId + "-count");
   if (note) {
-    const countries = collabCountries().length;
+    const countries = new Set(COLLABORATORS.map(c => c.country).filter(Boolean)).size;
     note.textContent = `${COLLABORATORS.length} institutions · ${countries} countries`;
   }
 }
