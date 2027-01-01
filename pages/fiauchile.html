@@ -103,28 +103,32 @@ Building Evaluation Benchmarks For Hate Speech Detection with Moral Rationales
     <div class="clearfix">
 <font size="2"> 
       <p align="justify">
-          This project involves a diverse team of social psychologists, computer scientists, and linguists from Brazil, Australia, Germany, the Netherlands, Italy, United Kingdom, and United States. 
-          In this project, we have selected annotators from various cultural backgrounds. This cultural diversity enables the team to measure biases and subjectivity across regions, offering insights into both intra-national 
-          and cross-national differences. Additionally, the datasets will facilitate comparisons of models trained in different cultural contexts, revealing how moral, political, and cultural values influence the perception 
-         and spread of hate speech and misinformation.</p>   
+          Large Language Models (LLMs) have demonstrated remarkable capabilities across a wide range of applications. However, their increasing adoption in high-stakes domains has intensified concerns regarding factual reliability, interpretability, and hallucination propagation. 
+          Although Retrieval-Augmented Generation (RAG) systems improve factual grounding by incorporating external evidence during generation, current retrieval mechanisms remain vulnerable to evidential misalignment, whereby semantically related but factually unsupported or contradictory passages are retrieved. 
+          This limitation compromises the reliability of downstream reasoning processes and may amplify hallucinations, particularly in sensitive domains such as healthcare, governance, and legal decision-making. Furthermore, most existing hallucination benchmarks and factuality evaluation resources are available primarily in English, limiting the development and assessment of trustworthy language technologies for underrepresented languages such as Chilean Spanish.
+      </p>   
         <p align="justify">
-           Previous research has established a link between morality and shared content in digital environments, as well as between morality and hate speech (Kennedy et al., 2023), 
-           underscoring the need for a detailed analysis of the moral framing in election propaganda and hate speech. Proposed and initiated by <b>Francielle Vargas</b>, a computer scientist 
-           at the University of São Paulo, and <b>Jackson Trager</b>, a social psychologist at the University of Southern California, this project sits at the intersection of sociotechnical systems, 
-           AI and society, election studies, and culturally sensitive AI. The project aims to make significant contributions to these fields through representative data collection and explainability 
-           in AI models, with a particular focus on AI safety and transparency in cross-cultural contexts.  </p> 
+          <b>To address this gap, this project proposes a unified framework for rationale-supervised benchmarking and attention alignment aimed at mitigating hallucinations in retrieval-augmented language models for Chilean Spanish</b>. 
+           The central hypothesis is that human rationale supervision can improve evidence faithfulness by aligning retrieval and attention mechanisms with verifiable evidence, thereby reducing hallucination propagation while enhancing interpretability and robustness. To address both multilingual and methodological limitations, the project will develop the first benchmark dataset for hallucination mitigation and rationale-supervised retrieval in Chilean Spanish. The dataset will include evidence rationale
+           annotations, multilingual evaluation protocols, and factuality assessment tasks for retrieval-augmented language models. Additionally, existing English benchmarks will be extended with explicit rationale annotations to support evidence-grounded evaluation across languages. Methodologically, the project combines rationale-supervised retrieval alignment and supervised attention alignment to encourage models to prioritize evidence that is factually supportive rather than merely semantically related.
+            Retrieval alignment methods will integrate dense retrieval, contrastive learning, rationale-aware ranking objectives, and multilingual retrieval optimization. Attention alignment methods will incorporate auxiliary supervision losses that guide attention distributions toward evidence-supported
+            rationale spans during generation. The project will also investigate the impact of rationale supervision on internal reasoning dynamics through probing techniques, activation analysis, and representation similarity analysis. Finally, the proposed methods will be evaluated under noisy and adversarial
+            retrieval conditions, including contradictory evidence, incomplete retrieval, and domain shifts.
+            Evaluation will consider factual consistency, hallucination mitigation, faithfulness, interpretability, and robustness. The expected outcomes include: (i) the first benchmark dataset for hallucination mitigation and rationale-supervised retrieval in Chilean Spanish; (ii) novel rationale-supervised retrieval and
+          attention alignment methods for trustworthy RAG systems; (iii) multilingual evaluation protocols for evidence-grounded reasoning; and (iv) open scientific resources that support future research in trustworthy and interpretable AI. Overall, the project contributes to advancing multilingual trustworthy AI while strengthening the scientific infrastructure required for evidence-based language technologies in Chile.. 
+        </p> 
      <p align="justify">
-       <b>Key Terms</b>: Natural Language Processing; Sociotechnical Systems; AI and Society; Election Studies; Human-Centered AI; Representative Data Collection; Culturally Sensitive AI; Misinformation, Hate Speech, and Propaganda; Explainability in AI Models; Fairness and Bias Mitigation.
+       <b>Key Terms</b>: Trustworthy NLP, Retrieval-Augmented Generation (RAG), Hallucination Mitigation, Rationale Supervision, Evidence-Grounded Reasoning, Retrieval Alignment, Attention Alignment, Mechanistic Interpretability, Multilingual NLP, Chilean Spanish.
     </p>
 
 <p align="justify">
   <h5><b>References</b></h5>
    <font size="2">
       <ul>
-         <li>Brendan Kennedya, Preni Golazizian, Jackson Trager, Mohammad Atari, Joe Hoovera, Aida Mostafazadeh Davania, and Morteza Dehghani (2023). <i>The (moral) language of hate</i>. PNAS Nexus, 2(7). </li>
-         <li>Joe Hoover, Gwenyth Portillo-Wightman, Leigh Yeh, Shreya Havaldar, Aida Mostafazadeh Davani, Ying Lin, Brendan Kennedy, Mohammad Atari, Zahra Kamel, Madelyn Mendlen, Gabriela Moreno, Christina Park, Tingyee E. Chang, Jenna Chin, Christian Leong, Jun Yen Leung, Arineh Mirinjian, and Morteza Dehghani (2020). <i>Moral Foundations Twitter Corpus: A Collection of 35k Tweets Annotated for Moral Sentiment</i>. Social Psychological and Personality Science, 11(8), 1057-1071.</li> 
-         <li>Isadora Salles, Francielle Vargas, Fabrício Benevenuto (2025). <i>HateBRXplain: A Benchmark Dataset with Human-Annotated Rationales for Explainable Hate Speech Detection in Brazilian Portuguese.</i> 31st International Conference on Computational Linguistics (COLING 2025). pp. 6659–6669. Abu Dhabi, UAE.</li>
-
+         <li>Cheng Niu, Yuanhao Wu, Juno Zhu, Siliang Xu, KaShun Shum, Randy Zhong, Juntong Song, and Tong Zhang (2024). <i>RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models</i>. Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (ACL), pp. 10862–10878.</li>
+         <li>Luyu Gao, Zhuyun Dai, Panupong Pasupat, Anthony Chen, Arun Tejasvi Chaganty, Yicheng Fan, Vincent Zhao, Ni Lao, Hongrae Lee, Da-Cheng Juan, and Kelvin Guu (2023). <i>RARR: Researching and Revising What Language Models Say, Using Language Models</i>. Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (ACL), pp. 16477–16508.</li>
+        <li>Ayush Agrawal, Mirac Suzgun, Lester Mackey, and Adam Kalai (2024). <i>Do Language Models Know When They’re Hallucinating References?</i> Findings of the Association for Computational Linguistics (EACL), pp. 912–928.</li>
+        <li>Shudong Liu, Zhaocong Li, Xuebo Liu, Runzhe Zhan, Derek F. Wong, Lidia S. Chao, and Min Zhang (2024). <i>Can LLMs Learn Uncertainty on Their Own? Expressing Uncertainty Effectively in A Self-Training Manner</i>. Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP), pp. 21635–21645.</li>
       </ul>
    </font> 
       
@@ -137,33 +141,14 @@ Building Evaluation Benchmarks For Hate Speech Detection with Moral Rationales
   <h5><b>Principal Investigators</b></h5>
    <font size="2">
       <ul>
-         <li><a href="https://github.com/franciellevargas">Francielle Vargas</a>. Faculty of Physical and Mathematical Sciences, University of Chile, Chile
-         <li><a href="https://www.jacksonptrager.com/">Jackson Trager</a>. Department of Psychology, University of Southern California, USA
-            
+         <li><a href="https://github.com/franciellevargas">Francielle Vargas</a>. Faculty of Physical and Mathematical Sciences, University of Chile, Chile        
       </ul>
    </font> 
      <h5><b>Researchers</b></h5>
         <ul>
            <font size="2">
-            <li><a href="https://research.google/people/107835/">Andrew Smart</a>. Senior Researcher Scientist, Google Research, USA
-            <li><a href="https://juliamendelsohn.github.io/">Julia Mendelsohn</a>. College of Information, University of Maryland, USA
             <li><a href="https://scholar.google.com/citations?user=fgPaMNgAAAAJ&hl=en">Diego Alves</a>. Department of Language Science and Technology, Saarland University, Germany
-            <li><a href="https://mattguida.github.io/">Matteo Guida</a>. School of Computing and Information Systems, University of Melbourne, Australia
-            <li><a href="https://shmuhammadd.github.io/">Shamsuddeen H. Muhammad</a>. Google DeepMind Academic & Imperial College London, UK
-            <li><a href="https://www.universiteitleiden.nl/en/staffmembers/akrati-saxena#tab-1">Akrati Saxena</a>.Leiden Institute of Advanced Computer Science, Leiden University, Netherlands
-            <li><a href="https://dardem.github.io/">Daryna Dementieva</a>. School of Computation, Information and Technology, Technical University of Munich, Germany
-            <li><a href="https://mikelkn.github.io/">Mikel Ngueajio</a>. Department of Computer Science, Howard University, USA
-            <li><a href="https://scholar.google.com/citations?user=lE6EWMUAAAAJ&hl=en">Arianna Muti</a>. Department of Computer Science, Bocconi University, Italy
-            <li><a href="https://www.therealthapa.com/">Surendrabikram Thapa</a>. Department of Computer Science, Virginia Tech, USA 
-            <li><a href="https://rhitabrat.github.io/">Rhitabrat Pokharel</a>. College of Engineering and Computer Science, Portland State University, USA 
-            <li><a href="https://berkatil.github.io/">Berk Atıl</a>. School of Computer Science and Engineering, Pennsylvania State University, USA
-            <li><a href="https://www.linkedin.com/in/amanda-cercas-curry/"> Amanda Cercas Curry</a>. Department of Social Statistics, University of Manchester, UK
-            <li><a href="https://www.linkedin.com/in/benedetta-muscato-092707206/">Benedetta Muscato</a>. Scuola Normale Superiore, Italy  
-            <li><a href="https://scholar.google.com/citations?hl=en&user=Ebof6AMAAAAJ&view_op=list_works&gmla=AL3_zihMvBV4s8HqvPJs1Hnf6K3pOL2PR50upt7R6j-Y1M7NBAAUiAILhY3RMC66KG8W6tYmHB1ljtNroOkCTcEh/">Yalda Daryani</a>. Department of Psychology,  University of Southern California, USA 
-            <li><a href="https://scholar.google.com/citations?user=PnvXgo8AAAAJ&hl=en">Farzan Karimi-Malekabadi</a>. Department of Psychology, University of Southern California, USA  
-            <li><a href="https://fmplaza.github.io/">Flor Plaza</a>. Institute of Advanced Computer Science, Leiden University, Netherlands
             <li><a href="https://web.cecs.pdx.edu/~ameeta/">Ameeta Agrawal</a>. College of Engineering and Computer Science, Portland State University, USA 
-            <li><a href="https://dornsife.usc.edu/profile/morteza-dehghani/">Morteza Dehghani</a>. Department of Psychology and Computer Science, University of Southern California, USA 
        </font>
        </ul>
  </div> 
@@ -174,58 +159,26 @@ Building Evaluation Benchmarks For Hate Speech Detection with Moral Rationales
   </p>
 
 <!-- Publications --> 
-<body>
-
-  <h5 id="publications"><b>Publications</b></h5>
-  <p style="font-size: 0.85em;">(*) Equal contribution.</p>
-
-</body>
-       
-<font size="2">     
-<ol>    
-    <ul>    
-      <li>   
-        <p align="left"><b>Self-Explaining Hate Speech Detection with Moral Rationales</b> <br>   
-       <u>Francielle Vargas</u>, Jackson Trager, Diego Alves, Surendrabikram Thapa, Matteo Guida, Berk Atil, Daryna Dementieva, Andrew Smart, Ameeta Agrawal<br> 
-       <i>Findings of the Association for Computational Linguistics: ACL 2026.</i> pp. 1-18. San Diego, USA.
-       <a href="https://aclanthology.org/2026.findings-acl.1704/">see</a>
-       <!-- 
-        -->  
-     </li>   
-  </ul>    
-</ol> 
-
-<ol>    
-    <ul>    
-      <li>   
-        <p align="left"><b>MFTCXplain: A Multilingual Benchmark Dataset for Evaluating the Moral Reasoning of LLMs through Multi-hop Hate Speech Explanation</b> <br>   
-       Jackson Trager*, <u>Francielle Vargas</u>*, Diego Alves, Matteo Guida, Mikel Ngueajio, Ameeta Agrawal, Yalda Daryanai, Farzan Karimi-Malekabadi, Flor Miriam Plaza-del-Arco<br> 
-        <i>Findings of the Association for Computational Linguistics: EMNLP 2025. </i> pp. 15709–15740. Suzhou, China.
-       <a href="https://aclanthology.org/2025.findings-emnlp.851/">see</a>
-       <!-- 
-        -->  
-     </li>   
-  </ul>    
-</ol>
+   <body>
    
- <body>      
-    <h5><A NAME = "1"><b>Presentation</b> </h5> 
- </body>
-<ol>    
-    <ul>    
-      <li>   
-        <p align="left"><b>Brazil#WithoutHate: Self-Explaining and Moral-Aware AI for Hate Speech Detection.</b> <br>   
-       <!-- <u>Francielle Vargas</u> <br> --> 
-       <i>Applied Social Media Lab Synthesizer & Open Showcase (2025)</i> Berkman Klein Center for Internet & Society at Harvard University. Poster Presentation. pp. 1-1. 
-       <a href="doc/ASML_harvard_2025.pdf">see</a>
-       <!-- 
-        -->  
-     </li>   
-  </ul>    
-</ol> 
-
+     <h5 id="publications"><b>Publications</b></h5>
+     <p style="font-size: 0.85em;">(*) Equal contribution.</p>
    
-  </font>   
+   </body>
+          
+   <font size="2">    
+   <ol>
+     <ul>
+       <li>
+         <p align="left"><b>Self-Explaining Retrieval-Augmented Language Models via Contrastive Evidence Alignment</b><br>
+         <u>Francielle Vargas</u>, João Robiatti, Diego Alves, Lucas Pascotti Valem, Maximilian Seeth, Jackson Trager, Daniel Pedronette, Ameeta Agrawal, André Freitas<br>
+         <i>arXiv preprint arXiv:2606.01482, 2026.</i>
+         <a href="https://arxiv.org/abs/2606.01482">see</a>
+         </p>
+       </li>
+     </ul>
+   </ol>
+     </font>   
 <hr>       
 </hr>  
       
@@ -236,20 +189,9 @@ Building Evaluation Benchmarks For Hate Speech Detection with Moral Rationales
 
       <h6><b>AI Method</b></h6>
         <ul>
-          <li><a href="https://arxiv.org/abs/2601.03481v1">SMRA</a>: Supervised Moral Rational Attention for Self-Explaining Hate Speech Detection.
+          <li><a href="https://arxiv.org/abs/2601.03481v1">CERA</a>: Contrastive Evidence Rationale Attention for 
       </ul>
 
-     
-     <h6><b>Datasets</b></h6>
-        <ul>
-          <li><a href="https://github.com/franciellevargas/MFTCXplain">MFTCXplain</a>: The First Multilingual Benchmark Dataset for Evaluating the Moral Reasoning of Large Language Models by Multi-hop Hate Speech Explanations. 
-          <li><a href="https://huggingface.co/datasets/franciellevargas/HateBRMoralXplain">HateBRMoralXplain</a>: A Benchmark Dataset with Moral Rationales for Explainable Hate Speech Detection in Brazilian Portuguese.
-        </ul>
-
-       <h6><b>Software</b></h6>
-        <ul>
-          <li><a href="http://143.107.183.175:14581/">Brazil#WithoutHate</a>: A Self-Explaining and Moral-Aware AI System for Hate Speech Detection in Brazilian Portuguese.
-      </ul>
    
    </div>
   </font>  
