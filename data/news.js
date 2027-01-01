@@ -77,7 +77,6 @@ const COLLABORATORS = [
   { name: "National Institute of Japanese Literature",    country: "Japan",        url:  "https://aclanthology.org/2022.case-1.31v2.pdf"},
   { name: "Delhi Technological University",      country: "India",                 url: "https://aclanthology.org/2024.case-1.31.pdf"},
   { name: "Koc University",                     country: "Turkey",                 url: "https://aclanthology.org/2022.case-1.31v2.pdf"},
-  { name: "Adolfo Ibáñez University",           country: "Chile",                  url: ""},
 ];
 
 
