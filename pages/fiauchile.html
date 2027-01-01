@@ -81,60 +81,63 @@ Trustworthy LLMs: Rationale Supervision and Evidence-Based Attention Alignment i
 </header>
 
 
-    <!-- Content -->
-
-    <div class="container mt-5">
-      <div class="post">
-
-  <header class="post-header">
-    <h1 class="post-title">
-     <span class="font-weight-bold">Building Benchmarks For Hate Speech Detection with Moral Rationales</span>  
-    </h1>
-     <p> </p>
-  </header>
-
-  <article>
-    <div class="profile float-right">
-        <div class="address">
-          <!-- <p>555 your office number</p> --> <!-- <p>123 your address street</p> --> <!-- <p>Your City, State 12345</p> -->
-        </div>    
-    </div>
-    
-    <div class="clearfix">
-<font size="2"> 
-      <p align="justify">
-          Large Language Models (LLMs) have demonstrated remarkable capabilities across a wide range of applications. However, their increasing adoption in high-stakes domains has intensified concerns regarding factual reliability, interpretability, and hallucination propagation. 
-          Although Retrieval-Augmented Generation (RAG) systems improve factual grounding by incorporating external evidence during generation, current retrieval mechanisms remain vulnerable to evidential misalignment, whereby semantically related but factually unsupported or contradictory passages are retrieved. 
-          This limitation compromises the reliability of downstream reasoning processes and may amplify hallucinations, particularly in sensitive domains such as healthcare, governance, and legal decision-making. Furthermore, most existing hallucination benchmarks and factuality evaluation resources are available primarily in English, limiting the development and assessment of trustworthy language technologies for underrepresented languages such as Chilean Spanish.
-      </p>   
-        <p align="justify">
-          <b>To address this gap, this project proposes a unified framework for rationale-supervised benchmarking and attention alignment aimed at mitigating hallucinations in retrieval-augmented language models for Chilean Spanish</b>. 
-           The central hypothesis is that human rationale supervision can improve evidence faithfulness by aligning retrieval and attention mechanisms with verifiable evidence, thereby reducing hallucination propagation while enhancing interpretability and robustness. To address both multilingual and methodological limitations, the project will develop the first benchmark dataset for hallucination mitigation and rationale-supervised retrieval in Chilean Spanish. The dataset will include evidence rationale
-           annotations, multilingual evaluation protocols, and factuality assessment tasks for retrieval-augmented language models. Additionally, existing English benchmarks will be extended with explicit rationale annotations to support evidence-grounded evaluation across languages. Methodologically, the project combines rationale-supervised retrieval alignment and supervised attention alignment to encourage models to prioritize evidence that is factually supportive rather than merely semantically related.
-            Retrieval alignment methods will integrate dense retrieval, contrastive learning, rationale-aware ranking objectives, and multilingual retrieval optimization. Attention alignment methods will incorporate auxiliary supervision losses that guide attention distributions toward evidence-supported
-            rationale spans during generation. The project will also investigate the impact of rationale supervision on internal reasoning dynamics through probing techniques, activation analysis, and representation similarity analysis. Finally, the proposed methods will be evaluated under noisy and adversarial
-            retrieval conditions, including contradictory evidence, incomplete retrieval, and domain shifts.
-            Evaluation will consider factual consistency, hallucination mitigation, faithfulness, interpretability, and robustness. The expected outcomes include: (i) the first benchmark dataset for hallucination mitigation and rationale-supervised retrieval in Chilean Spanish; (ii) novel rationale-supervised retrieval and
-          attention alignment methods for trustworthy RAG systems; (iii) multilingual evaluation protocols for evidence-grounded reasoning; and (iv) open scientific resources that support future research in trustworthy and interpretable AI. Overall, the project contributes to advancing multilingual trustworthy AI while strengthening the scientific infrastructure required for evidence-based language technologies in Chile.. 
-        </p> 
-     <p align="justify">
-       <b>Key Terms</b>: Trustworthy NLP, Retrieval-Augmented Generation (RAG), Hallucination Mitigation, Rationale Supervision, Evidence-Grounded Reasoning, Retrieval Alignment, Attention Alignment, Mechanistic Interpretability, Multilingual NLP, Chilean Spanish.
-    </p>
-
-<p align="justify">
-  <h5><b>References</b></h5>
-   <font size="2">
-      <ul>
-         <li>Cheng Niu, Yuanhao Wu, Juno Zhu, Siliang Xu, KaShun Shum, Randy Zhong, Juntong Song, and Tong Zhang (2024). <i>RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models</i>. Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (ACL), pp. 10862–10878.</li>
-         <li>Luyu Gao, Zhuyun Dai, Panupong Pasupat, Anthony Chen, Arun Tejasvi Chaganty, Yicheng Fan, Vincent Zhao, Ni Lao, Hongrae Lee, Da-Cheng Juan, and Kelvin Guu (2023). <i>RARR: Researching and Revising What Language Models Say, Using Language Models</i>. Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (ACL), pp. 16477–16508.</li>
-        <li>Ayush Agrawal, Mirac Suzgun, Lester Mackey, and Adam Kalai (2024). <i>Do Language Models Know When They’re Hallucinating References?</i> Findings of the Association for Computational Linguistics (EACL), pp. 912–928.</li>
-        <li>Shudong Liu, Zhaocong Li, Xuebo Liu, Runzhe Zhan, Derek F. Wong, Lidia S. Chao, and Min Zhang (2024). <i>Can LLMs Learn Uncertainty on Their Own? Expressing Uncertainty Effectively in A Self-Training Manner</i>. Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP), pp. 21635–21645.</li>
-      </ul>
-   </font> 
-      
-</font>
-<hr>       
-</hr> 
+             <!-- Content -->
+         
+             <div class="container mt-5">
+               <div class="post">
+         
+           <header class="post-header">
+             <h1 class="post-title">
+              <span class="font-weight-bold">Building Benchmarks For Hate Speech Detection with Moral Rationales</span>  
+             </h1>
+              <p> </p>
+           </header>
+         
+           <article>
+             <div class="profile float-right">
+                 <div class="address">
+                   <!-- <p>555 your office number</p> --> <!-- <p>123 your address street</p> --> <!-- <p>Your City, State 12345</p> -->
+                 </div>    
+             </div>
+             
+             <div class="clearfix">
+         <font size="2"> 
+               <p align="justify">
+                   Large Language Models (LLMs) have demonstrated remarkable capabilities across a wide range of applications. However, their increasing adoption in high-stakes domains has intensified concerns regarding factual reliability, interpretability, and hallucination propagation. 
+                   Although Retrieval-Augmented Generation (RAG) systems improve factual grounding by incorporating external evidence during generation, current retrieval mechanisms remain vulnerable to evidential misalignment, whereby semantically related but factually unsupported or contradictory passages are retrieved. 
+                   This limitation compromises the reliability of downstream reasoning processes and may amplify hallucinations, particularly in sensitive domains such as healthcare, governance, and legal decision-making. Furthermore, most existing hallucination benchmarks and factuality evaluation resources are available primarily in English, limiting the development and assessment of trustworthy language technologies for underrepresented languages such as Chilean Spanish.
+               </p>   
+                 <p align="justify">
+                   <b>To address this gap, this project proposes a unified framework for rationale-supervised benchmarking and attention alignment aimed at mitigating hallucinations in retrieval-augmented language models for Chilean Spanish</b>. 
+                    The central hypothesis is that human rationale supervision can improve evidence faithfulness by aligning retrieval and attention mechanisms with verifiable evidence, thereby reducing hallucination propagation while enhancing interpretability and robustness. To address both multilingual and methodological limitations, the project will develop the first benchmark dataset for hallucination mitigation and rationale-supervised retrieval in Chilean Spanish. The dataset will include evidence rationale
+                    annotations, multilingual evaluation protocols, and factuality assessment tasks for retrieval-augmented language models. Additionally, existing English benchmarks will be extended with explicit rationale annotations to support evidence-grounded evaluation across languages. Methodologically, the project combines rationale-supervised retrieval alignment and supervised attention alignment to encourage models to prioritize evidence that is factually supportive rather than merely semantically related.
+                     Retrieval alignment methods will integrate dense retrieval, contrastive learning, rationale-aware ranking objectives, and multilingual retrieval optimization. Attention alignment methods will incorporate auxiliary supervision losses that guide attention distributions toward evidence-supported
+                     rationale spans during generation. The project will also investigate the impact of rationale supervision on internal reasoning dynamics through probing techniques, activation analysis, and representation similarity analysis. Finally, the proposed methods will be evaluated under noisy and adversarial
+                     retrieval conditions, including contradictory evidence, incomplete retrieval, and domain shifts.
+                     Evaluation will consider factual consistency, hallucination mitigation, faithfulness, interpretability, and robustness. The expected outcomes include: (i) the first benchmark dataset for hallucination mitigation and rationale-supervised retrieval in Chilean Spanish; (ii) novel rationale-supervised retrieval and
+                   attention alignment methods for trustworthy RAG systems; (iii) multilingual evaluation protocols for evidence-grounded reasoning; and (iv) open scientific resources that support future research in trustworthy and interpretable AI. Overall, the project contributes to advancing multilingual trustworthy AI while strengthening the scientific infrastructure required for evidence-based language technologies in Chile.. 
+                 </p> 
+              <p align="justify">
+                <b>Key Terms</b>: Trustworthy NLP, Retrieval-Augmented Generation (RAG), Hallucination Mitigation, Rationale Supervision, Evidence-Grounded Reasoning, Retrieval Alignment, Attention Alignment, Mechanistic Interpretability, Multilingual NLP, Chilean Spanish.
+             </p>
+         
+         <p align="justify">
+           <h5><b>References</b></h5>
+            <font size="2">
+               <ul>
+                  <li>Cheng Niu, Yuanhao Wu, Juno Zhu, Siliang Xu, KaShun Shum, Randy Zhong, Juntong Song, and Tong Zhang (2024). <i>RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models</i>. Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (ACL), pp. 10862–10878.</li>
+                  <li>Luyu Gao, Zhuyun Dai, Panupong Pasupat, Anthony Chen, Arun Tejasvi Chaganty, Yicheng Fan, Vincent Zhao, Ni Lao, Hongrae Lee, Da-Cheng Juan, and Kelvin Guu (2023). <i>RARR: Researching and Revising What Language Models Say, Using Language Models</i>. Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (ACL), pp. 16477–16508.</li>
+                 <li>Ayush Agrawal, Mirac Suzgun, Lester Mackey, and Adam Kalai (2024). <i>Do Language Models Know When They’re Hallucinating References?</i> Findings of the Association for Computational Linguistics (EACL), pp. 912–928.</li>
+                 <li>Shudong Liu, Zhaocong Li, Xuebo Liu, Runzhe Zhan, Derek F. Wong, Lidia S. Chao, and Min Zhang (2024). <i>Can LLMs Learn Uncertainty on Their Own? Expressing Uncertainty Effectively in A Self-Training Manner</i>. Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP), pp. 21635–21645.</li>
+               </ul>
+            </font> 
+               
+         </font>
+         <hr>       
+         </hr> 
+                
+        <h5 id="publications"><b>Funding</b></h5>
+         Research Support Fund for Early-Career Academics, Faculty of Physical and Mathematical Sciences, University of Chile (USD 12,000).
      
  <div>      
    <p align="justify">
